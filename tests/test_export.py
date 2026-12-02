@@ -64,3 +64,22 @@ def test_dump_is_valid_json_with_trailing_newline():
     _, out = _export()
     text = export.dump(out)
     assert text.endswith("\n") and json.loads(text) == out
+
+
+def test_export_lists_every_language_not_just_the_top_few():
+    data, out = _export()
+    names = [l["name"] for l in out["languages_all"]]
+    assert set(data.personal.languages) <= set(names)
+    assert len(names) >= len(out["languages"])
+    assert names[: len(out["languages"])] == [l["name"] for l in out["languages"]]
+    pcts = [l["pct"] for l in out["languages_all"]]
+    assert pcts == sorted(pcts, reverse=True)
+    assert abs(sum(pcts) - 100) < 0.5
+
+
+def test_personal_scope_languages_all_ignores_work_bytes():
+    from dataclasses import replace
+    data = sample_board_data()
+    data = replace(data, languages_scope="personal")
+    out = export.build_export(data, compute_stats(data))
+    assert {l["name"] for l in out["languages_all"]} == set(data.personal.languages)

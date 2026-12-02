@@ -27,6 +27,25 @@ def _iso(d: date | None) -> str | None:
     return d.isoformat() if d else None
 
 
+def _all_languages(data: BoardData) -> list[dict]:
+    """Every language on the board, not just the top few, with one-decimal percents.
+
+    Same byte pool as the board's `languages` (work bytes only when the scope is
+    combined). Ties break alphabetically, like `language_shares`.
+    """
+    merged: dict[str, int] = {}
+    sides = [data.personal.languages]
+    if data.languages_scope == "combined" and data.work:
+        sides.append(data.work.languages)
+    for side in sides:
+        for name, size in (side or {}).items():
+            if size > 0:
+                merged[name] = merged.get(name, 0) + size
+    total = sum(merged.values())
+    ranked = sorted(merged.items(), key=lambda item: (-item[1], item[0]))
+    return [{"name": n, "pct": round(100 * size / total, 1)} for n, size in ranked] if total else []
+
+
 def _calendar_extras(data: BoardData) -> dict:
     """Weekly series and busiest/average figures over the same 53-week window as the board."""
     merged = merge_calendars(data.personal.calendar, data.work.calendar if data.work else {})
@@ -70,6 +89,7 @@ def build_export(data: BoardData, stats: BoardStats) -> dict:
                      "reviews": _split(stats.all_time.reviews)},
         "stars": stats.stars,
         "languages": [{"name": n, "pct": p} for n, p in stats.languages],
+        "languages_all": _all_languages(data),
         "languages_scope": stats.languages_scope,
         "visitors": stats.visitors,
         "visitors_as_of": _iso(stats.visitors_as_of),
