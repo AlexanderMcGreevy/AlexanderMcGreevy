@@ -23,7 +23,7 @@ from dataclasses import replace
 from datetime import date
 from pathlib import Path
 
-from . import github
+from . import export, github
 from .errors import PersistentError
 from .github import GraphQL
 from .models import AccountData, BoardData
@@ -40,6 +40,7 @@ ASSETS_DIR = "assets"
 WIDE_FILE = "scoreboard.svg"
 NARROW_FILE = "scoreboard-narrow.svg"
 STATE_FILE = "state.json"
+STATS_FILE = "stats.json"
 
 _VISITORS_OPEN = re.compile(r'<g\b[^>]*\sid="%s"[^>]*>' % re.escape(VISITORS_ID))
 _G_TAG = re.compile(r"<(/?)g\b[^>]*?(/?)>")
@@ -205,6 +206,14 @@ def _changed(path: Path, svg: str) -> bool:
     return strip_volatile(existing) != strip_volatile(svg)
 
 
+def _json_changed(path: Path, text: str) -> bool:
+    try:
+        existing = path.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        return True
+    return export.strip_volatile_json(existing) != export.strip_volatile_json(text)
+
+
 def run(env: Mapping[str, str], out_dir: Path, today: date,
         gql_factory: Callable[[str], GraphQL],
         fetch_visitors: Callable[[], int | None]) -> int:
@@ -235,10 +244,15 @@ def run(env: Mapping[str, str], out_dir: Path, today: date,
     ))
     outputs = {assets / WIDE_FILE: render_wide(stats),
                assets / NARROW_FILE: render_narrow(stats)}
+    stats_path = assets / STATS_FILE
+    stats_text = export.dump(export.build_export(
+        BoardData(today=today, personal=personal, work=work, languages_scope=scope,
+                  visitors=count, visitors_as_of=as_of), stats))
 
-    if any(_changed(path, svg) for path, svg in outputs.items()):
+    if any(_changed(path, svg) for path, svg in outputs.items()) or _json_changed(stats_path, stats_text):
         for path, svg in outputs.items():
             atomic_write_text(path, svg)
+        atomic_write_text(stats_path, stats_text)
         if count is not None and as_of is not None:
             save_state(state_path, count, as_of)
         _log("board: written")
