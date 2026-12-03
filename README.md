@@ -82,7 +82,8 @@ Most of my 2026 work lives in private Waterside Group repos under my work accoun
 - 💼 **[CARDinal](https://github.com/AlexanderMcGreevy/CARDinal)** — swap digital business cards and resumes phone to phone
 - 🎬 **[Moovie](https://github.com/AlexanderMcGreevy/Moovie)** — rank movies against each other and compare lists with friends
 - 🎮 **[Tetris](https://github.com/AlexanderMcGreevy/Tetris)** — the classic, from scratch in Java Swing
-- 🏔️ **[The Climb](https://alexandermcgreevy.github.io/portfolio-site/)** — my portfolio, a site you scroll up a mountain ([code](https://github.com/AlexanderMcGreevy/portfolio-site))
+- 🌐 **[Portfolio](https://alexandermcgreevy.github.io/portfolio-site/)** — projects, experience and skills, with a 3D model of the Presidential Range up top ([code](https://github.com/AlexanderMcGreevy/portfolio-site))
+- 🏔️ **[The Climb](https://alexandermcgreevy.github.io/portfolio-site/climb.html)** — the same portfolio as a site you scroll up a mountain
 
 ---
 
