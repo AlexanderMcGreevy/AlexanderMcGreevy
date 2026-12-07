@@ -1,18 +1,18 @@
 {
  "active_days": {
-  "count": 169,
-  "pct": 46
+  "count": 171,
+  "pct": 47
  },
  "all_time": {
   "commits": {
-   "personal": 1220,
-   "total": 6765,
-   "work": 5545
+   "personal": 1225,
+   "total": 6822,
+   "work": 5597
   },
   "pull_requests": {
-   "personal": 100,
-   "total": 903,
-   "work": 803
+   "personal": 101,
+   "total": 927,
+   "work": 826
   },
   "reviews": {
    "personal": 0,
@@ -21,7 +21,7 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "avg_per_active_day": 43.4,
  "busiest_day": {
   "count": 425,
@@ -34,61 +34,61 @@
  "languages": [
   {
    "name": "Swift",
-   "pct": 42
+   "pct": 54
   },
   {
    "name": "HTML",
-   "pct": 30
+   "pct": 24
   },
   {
    "name": "Python",
-   "pct": 11
+   "pct": 8
   },
   {
    "name": "JavaScript",
-   "pct": 6
+   "pct": 5
   },
   {
    "name": "Jupyter Notebook",
-   "pct": 6
+   "pct": 5
   }
  ],
  "languages_all": [
   {
    "name": "Swift",
-   "pct": 41.6
+   "pct": 53.7
   },
   {
    "name": "HTML",
-   "pct": 30.2
+   "pct": 24.0
   },
   {
    "name": "Python",
-   "pct": 10.8
+   "pct": 8.5
   },
   {
    "name": "JavaScript",
-   "pct": 6.5
+   "pct": 5.1
   },
   {
    "name": "Jupyter Notebook",
-   "pct": 6.1
+   "pct": 4.8
   },
   {
    "name": "Java",
-   "pct": 2.6
+   "pct": 2.0
   },
   {
    "name": "TypeScript",
-   "pct": 1.2
+   "pct": 1.0
   },
   {
    "name": "CSS",
-   "pct": 0.7
+   "pct": 0.5
   },
   {
    "name": "Shell",
-   "pct": 0.4
+   "pct": 0.3
   }
  ],
  "languages_scope": "personal",
@@ -96,12 +96,12 @@
  "streak": {
   "best": 19,
   "best_end": "2026-11-06",
-  "current": 6,
+  "current": 8,
   "window_only": false
  },
  "v": 1,
- "visitors": 770,
- "visitors_as_of": "2026-12-06",
+ "visitors": 775,
+ "visitors_as_of": "2026-12-07",
  "weekly": [
   1,
   0,
@@ -145,7 +145,7 @@
   99,
   206,
   105,
-  206,
+  207,
   212,
   508,
   1401,
@@ -154,13 +154,13 @@
   1165,
   581,
   580,
-  601,
-  0
+  603,
+  78
  ],
  "work_available": true,
  "year": {
-  "personal": 984,
-  "total": 7340,
-  "work": 6356
+  "personal": 989,
+  "total": 7420,
+  "work": 6431
  }
 }
