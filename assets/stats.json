@@ -1,18 +1,18 @@
 {
  "active_days": {
-  "count": 177,
+  "count": 178,
   "pct": 48
  },
  "all_time": {
   "commits": {
-   "personal": 1410,
-   "total": 7346,
-   "work": 5936
+   "personal": 1461,
+   "total": 7480,
+   "work": 6019
   },
   "pull_requests": {
-   "personal": 127,
-   "total": 1019,
-   "work": 892
+   "personal": 134,
+   "total": 1041,
+   "work": 907
   },
   "reviews": {
    "personal": 0,
@@ -21,8 +21,8 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-15",
- "avg_per_active_day": 45.4,
+ "as_of": "2026-12-16",
+ "avg_per_active_day": 46.0,
  "busiest_day": {
   "count": 425,
   "date": "2026-11-10"
@@ -34,61 +34,61 @@
  "languages": [
   {
    "name": "Swift",
-   "pct": 42
-  },
-  {
-   "name": "HTML",
    "pct": 34
   },
   {
+   "name": "HTML",
+   "pct": 29
+  },
+  {
    "name": "JavaScript",
-   "pct": 10
+   "pct": 26
   },
   {
    "name": "Python",
-   "pct": 7
+   "pct": 5
   },
   {
    "name": "Jupyter Notebook",
-   "pct": 4
+   "pct": 3
   }
  ],
  "languages_all": [
   {
    "name": "Swift",
-   "pct": 42.4
+   "pct": 34.0
   },
   {
    "name": "HTML",
-   "pct": 33.6
+   "pct": 28.6
   },
   {
    "name": "JavaScript",
-   "pct": 10.1
+   "pct": 26.0
   },
   {
    "name": "Python",
-   "pct": 6.7
+   "pct": 5.4
   },
   {
    "name": "Jupyter Notebook",
-   "pct": 3.8
+   "pct": 3.0
   },
   {
    "name": "Java",
-   "pct": 1.6
+   "pct": 1.3
   },
   {
    "name": "CSS",
-   "pct": 0.8
+   "pct": 0.9
   },
   {
    "name": "TypeScript",
-   "pct": 0.7
+   "pct": 0.6
   },
   {
    "name": "Shell",
-   "pct": 0.3
+   "pct": 0.2
   }
  ],
  "languages_scope": "personal",
@@ -96,12 +96,12 @@
  "streak": {
   "best": 19,
   "best_end": "2026-11-06",
-  "current": 15,
+  "current": 16,
   "window_only": false
  },
  "v": 1,
- "visitors": 787,
- "visitors_as_of": "2026-12-15",
+ "visitors": 791,
+ "visitors_as_of": "2026-12-16",
  "weekly": [
   0,
   0,
@@ -155,12 +155,12 @@
   580,
   603,
   455,
-  235
+  391
  ],
  "work_available": true,
  "year": {
-  "personal": 1200,
-  "total": 8037,
-  "work": 6837
+  "personal": 1258,
+  "total": 8193,
+  "work": 6935
  }
 }
