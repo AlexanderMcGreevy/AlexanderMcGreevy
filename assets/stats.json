@@ -5,14 +5,14 @@
  },
  "all_time": {
   "commits": {
-   "personal": 1475,
-   "total": 7503,
-   "work": 6028
+   "personal": 1491,
+   "total": 7562,
+   "work": 6071
   },
   "pull_requests": {
-   "personal": 144,
-   "total": 1051,
-   "work": 907
+   "personal": 153,
+   "total": 1072,
+   "work": 919
   },
   "reviews": {
    "personal": 0,
@@ -21,8 +21,8 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-16",
- "avg_per_active_day": 46.0,
+ "as_of": "2026-12-17",
+ "avg_per_active_day": 46.4,
  "busiest_day": {
   "count": 425,
   "date": "2026-11-10"
@@ -34,15 +34,15 @@
  "languages": [
   {
    "name": "Swift",
-   "pct": 34
+   "pct": 33
   },
   {
    "name": "HTML",
-   "pct": 28
+   "pct": 29
   },
   {
    "name": "JavaScript",
-   "pct": 27
+   "pct": 26
   },
   {
    "name": "Python",
@@ -56,15 +56,15 @@
  "languages_all": [
   {
    "name": "Swift",
-   "pct": 33.6
+   "pct": 33.1
   },
   {
    "name": "HTML",
-   "pct": 28.4
+   "pct": 29.1
   },
   {
    "name": "JavaScript",
-   "pct": 26.7
+   "pct": 26.3
   },
   {
    "name": "Python",
@@ -72,7 +72,7 @@
   },
   {
    "name": "Jupyter Notebook",
-   "pct": 3.0
+   "pct": 2.9
   },
   {
    "name": "Java",
@@ -80,7 +80,7 @@
   },
   {
    "name": "CSS",
-   "pct": 0.9
+   "pct": 1.0
   },
   {
    "name": "TypeScript",
@@ -100,8 +100,8 @@
   "window_only": false
  },
  "v": 1,
- "visitors": 792,
- "visitors_as_of": "2026-12-16",
+ "visitors": 793,
+ "visitors_as_of": "2026-12-17",
  "weekly": [
   0,
   0,
@@ -155,12 +155,12 @@
   580,
   603,
   455,
-  424
+  504
  ],
  "work_available": true,
  "year": {
-  "personal": 1282,
-  "total": 8226,
-  "work": 6944
+  "personal": 1307,
+  "total": 8306,
+  "work": 6999
  }
 }
