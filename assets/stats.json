@@ -1,18 +1,18 @@
 {
  "active_days": {
-  "count": 180,
+  "count": 181,
   "pct": 49
  },
  "all_time": {
   "commits": {
-   "personal": 1498,
-   "total": 7611,
-   "work": 6113
+   "personal": 1504,
+   "total": 7626,
+   "work": 6122
   },
   "pull_requests": {
-   "personal": 160,
-   "total": 1086,
-   "work": 926
+   "personal": 166,
+   "total": 1095,
+   "work": 929
   },
   "reviews": {
    "personal": 0,
@@ -21,8 +21,8 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-18",
- "avg_per_active_day": 46.5,
+ "as_of": "2026-12-19",
+ "avg_per_active_day": 46.4,
  "busiest_day": {
   "count": 425,
   "date": "2026-11-10"
@@ -56,7 +56,7 @@
  "languages_all": [
   {
    "name": "Swift",
-   "pct": 32.9
+   "pct": 32.8
   },
   {
    "name": "HTML",
@@ -64,7 +64,7 @@
   },
   {
    "name": "JavaScript",
-   "pct": 26.4
+   "pct": 26.5
   },
   {
    "name": "Python",
@@ -76,11 +76,11 @@
   },
   {
    "name": "Java",
-   "pct": 1.3
+   "pct": 1.2
   },
   {
    "name": "CSS",
-   "pct": 1.0
+   "pct": 1.1
   },
   {
    "name": "TypeScript",
@@ -95,13 +95,13 @@
  "stars": 11,
  "streak": {
   "best": 19,
-  "best_end": "2026-11-06",
-  "current": 18,
+  "best_end": "2026-12-18",
+  "current": 19,
   "window_only": false
  },
  "v": 1,
- "visitors": 793,
- "visitors_as_of": "2026-12-18",
+ "visitors": 796,
+ "visitors_as_of": "2026-12-19",
  "weekly": [
   0,
   0,
@@ -155,12 +155,12 @@
   580,
   603,
   455,
-  567
+  591
  ],
  "work_available": true,
  "year": {
-  "personal": 1321,
-  "total": 8369,
-  "work": 7048
+  "personal": 1333,
+  "total": 8393,
+  "work": 7060
  }
 }
