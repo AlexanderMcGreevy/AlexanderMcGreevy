@@ -1,17 +1,17 @@
 {
  "active_days": {
-  "count": 181,
-  "pct": 49
+  "count": 182,
+  "pct": 50
  },
  "all_time": {
   "commits": {
-   "personal": 1504,
-   "total": 7626,
+   "personal": 1544,
+   "total": 7666,
    "work": 6122
   },
   "pull_requests": {
-   "personal": 166,
-   "total": 1095,
+   "personal": 181,
+   "total": 1110,
    "work": 929
   },
   "reviews": {
@@ -21,7 +21,7 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "avg_per_active_day": 46.4,
  "busiest_day": {
   "count": 425,
@@ -42,7 +42,7 @@
   },
   {
    "name": "JavaScript",
-   "pct": 26
+   "pct": 27
   },
   {
    "name": "Python",
@@ -56,15 +56,15 @@
  "languages_all": [
   {
    "name": "Swift",
-   "pct": 32.8
+   "pct": 32.6
   },
   {
    "name": "HTML",
-   "pct": 29.3
+   "pct": 29.2
   },
   {
    "name": "JavaScript",
-   "pct": 26.5
+   "pct": 26.7
   },
   {
    "name": "Python",
@@ -94,16 +94,15 @@
  "languages_scope": "personal",
  "stars": 11,
  "streak": {
-  "best": 19,
-  "best_end": "2026-12-18",
-  "current": 19,
+  "best": 20,
+  "best_end": "2026-12-19",
+  "current": 20,
   "window_only": false
  },
  "v": 1,
  "visitors": 796,
- "visitors_as_of": "2026-12-19",
+ "visitors_as_of": "2026-12-20",
  "weekly": [
-  0,
   0,
   0,
   2,
@@ -155,12 +154,13 @@
   580,
   603,
   455,
-  591
+  646,
+  0
  ],
  "work_available": true,
  "year": {
-  "personal": 1333,
-  "total": 8393,
+  "personal": 1388,
+  "total": 8448,
   "work": 7060
  }
 }
