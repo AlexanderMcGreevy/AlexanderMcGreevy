@@ -1,17 +1,17 @@
 {
  "active_days": {
-  "count": 182,
+  "count": 184,
   "pct": 50
  },
  "all_time": {
   "commits": {
-   "personal": 1544,
-   "total": 7666,
+   "personal": 1600,
+   "total": 7722,
    "work": 6122
   },
   "pull_requests": {
-   "personal": 181,
-   "total": 1110,
+   "personal": 193,
+   "total": 1122,
    "work": 929
   },
   "reviews": {
@@ -21,8 +21,8 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-20",
- "avg_per_active_day": 46.4,
+ "as_of": "2026-12-21",
+ "avg_per_active_day": 46.3,
  "busiest_day": {
   "count": 425,
   "date": "2026-11-10"
@@ -94,14 +94,14 @@
  "languages_scope": "personal",
  "stars": 11,
  "streak": {
-  "best": 20,
-  "best_end": "2026-12-19",
-  "current": 20,
+  "best": 22,
+  "best_end": "2026-12-21",
+  "current": 22,
   "window_only": false
  },
  "v": 1,
  "visitors": 796,
- "visitors_as_of": "2026-12-20",
+ "visitors_as_of": "2026-12-21",
  "weekly": [
   0,
   0,
@@ -155,12 +155,12 @@
   603,
   455,
   646,
-  0
+  68
  ],
  "work_available": true,
  "year": {
-  "personal": 1388,
-  "total": 8448,
+  "personal": 1456,
+  "total": 8516,
   "work": 7060
  }
 }
