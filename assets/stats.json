@@ -21,7 +21,7 @@
   }
  },
  "all_time_work_available": true,
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "avg_per_active_day": 46.5,
  "busiest_day": {
   "count": 425,
@@ -101,9 +101,8 @@
  },
  "v": 1,
  "visitors": 796,
- "visitors_as_of": "2026-12-26",
+ "visitors_as_of": "2026-12-27",
  "weekly": [
-  0,
   0,
   2,
   13,
@@ -155,7 +154,8 @@
   603,
   455,
   646,
-  117
+  117,
+  0
  ],
  "work_available": true,
  "year": {
